@@ -189,11 +189,10 @@ Continuously sharpening my problem-solving through C++ and Java with 920+ DSA pr
 - Full-Stack Development best practices
 
 ---
-
 ##  Connect with Me  
 <p align="left">
   <a href="https://github.com/sangeethmarisamy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sangeeth-m/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/sangeethmarisamy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:kit28.24bcb046@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>  
 
@@ -202,10 +201,8 @@ Continuously sharpening my problem-solving through C++ and Java with 920+ DSA pr
 <div align="center">
 
 ###  Fun Fact
-*"In the vast universe of code, every problem is just a star waiting to be discovered!"*
+*"Whether it's tracking down a subtle bug in code or an anomaly in a network packet, every problem is a puzzle waiting to be solved!"*
 
 **⭐ From [Sangeeth M](https://github.com/sangeethmarisamy)**
 
 </div>
-
-this is the old readme keep the srtucture as same only change the content 
