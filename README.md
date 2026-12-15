@@ -71,54 +71,41 @@ Continuously improving my problem-solving through C++ and Java while exploring d
   </tr>
 
   <tr>
-    <td><b>ECHOSOUL</b><br><i>Digital Emotional Wellness Platform</i></td>
+    <td><b>PRIVACY-PRESERVING DATA SHARING GATEWAY</b><br><i>Secure Data Sharing Middleware</i></td>
     <td>
-      A comprehensive mental health platform designed to help teens and young adults process emotions, reflect, and grow through therapeutic tools and AI-powered support.
+      A privacy-aware middleware for secure organization-to-organization data sharing featuring sensitive-data detection, data minimization, OPA-based authorization, hybrid encryption (AES-GCM &amp; RSA-OAEP), tamper detection, and a blockchain-style key registry.
     </td>
     <td>
-      React.js • Tailwind CSS • MongoDB • Firebase • AI APIs
+      Spring Boot • Java • OPA • AES-GCM • RSA-OAEP • PostgreSQL • REST APIs
     </td>
     <td>
-      🔗 <a href="https://github.com/sabariyuhendh/echosoul" target="_blank">View →</a>
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>VULNERABILITY SCANNER</b><br><i>Real-time Web Application Security Scanner</i></td>
-    <td>
-      A collaborative project to build a real-time vulnerability scanner for web applications with comprehensive reporting and dashboard features.
-    </td>
-    <td>
-      React.js • Tailwind CSS • GitHub
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sabariyuhendh/vulnerability-scanner" target="_blank">View →</a>
+      🔗 <a href="https://github.com/sangeethmarisamy" target="_blank">View →</a>
     </td>
   </tr>
 
   <tr>
-    <td><b>DEVCONNECT</b><br><i>Developer Social Network & Collaboration Hub</i></td>
+    <td><b>GHOSTWARE</b><br><i>AI-Powered Network Intrusion Detection &amp; Automated Response System</i></td>
     <td>
-      A specialized social networking and collaboration platform designed exclusively for software developers, unifying professional networking, knowledge exchange, and peer collaboration.
+      A real-time network security system that monitors network traffic, detects anomalous activities using machine learning, and executes automated firewall responses to block suspicious IP addresses and improve threat response efficiency.
     </td>
     <td>
-      React.js • Node.js • MongoDB • WebSockets
+      Python • Machine Learning • Scikit-learn • Tshark • WebSockets • Linux • Bash • iptables
     </td>
     <td>
-      🔗 <a href="https://github.com/sabariyuhendh/devconnect" target="_blank">View →</a>
+      🔗 <a href="https://github.com/sangeethmarisamy" target="_blank">View →</a>
     </td>
   </tr>
 
   <tr>
-    <td><b>EXPENSE TRACKER</b><br><i>Financial Management System</i></td>
+    <td><b>TODO APPLICATION</b><br><i>Task Management System</i></td>
     <td>
-      A comprehensive expense tracker application built with Maven, featuring SQL database integration for efficient financial tracking and money management.
+      A Java-based task management application supporting CRUD operations, task categorization, and automated status updates for efficient task tracking, built with Maven for maintainable and scalable development.
     </td>
     <td>
-      Java • Maven • MySQL • Spring Boot
+      Java • Maven • MySQL • Swing
     </td>
     <td>
-      🔗 <a href="https://github.com/sabariyuhendh/expense-tracker" target="_blank">View →</a>
+      🔗 <a href="https://github.com/sangeethmarisamy" target="_blank">View →</a>
     </td>
   </tr>
 </table>
