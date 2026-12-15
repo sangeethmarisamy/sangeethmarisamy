@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=87CEEB&text=Sangeeth%20M&desc=Full-Stack%20Developer&descAlignY=66" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=87CEEB&text=Sangeeth%20M&desc=Software%20Engineer%20%26%20Cybersecurity%20Enthusiast&descAlignY=66" alt="Header" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=+Passionate+Full-Stack+Developer;🚀+Building+Modern+Web+Applications;+DSA+%26+Problem+Solving+Enthusiast;+Always+Learning+New+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=+Aspiring+Software+Engineer+%26+Cybersecurity+Enthusiast;🚀+Building+Secure+Full-Stack+%26+Backend+Systems;+DSA+%26+Competitive+Programming+(920%2B+Solved);+Linux%2C+Networking+%26+AI-Driven+Security" alt="Typing SVG" />
 
 </div>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
 
-  **Full-stack developer** skilled in JavaScript, React, Node.js, and Maven, focused on building modern and scalable web applications.
-Continuously improving my problem-solving through C++ and Java while exploring deeper concepts in DSA and system design.
-**A passionate learner** who loves creating efficient solutions and leveling up with every project.
+  **Aspiring Software Engineer & Cybersecurity Enthusiast** (3rd Year B.E. CSBS at KIT, CGPA: 8.52/10) skilled in Java, Spring Boot, React.js, Node.js, MySQL, Linux, and REST APIs.
+Experienced as a **Full-Stack Developer Intern** at LITZ Tech Pvt. Ltd. and Learnlogicify Technologies, building scalable web applications and secure data-sharing architectures.
+**A passionate problem solver** with 920+ DSA problems solved across LeetCode and CodeChef, alongside Top-10 and Top-15 finishes in national hackathons.
 </div>  
 
 
@@ -32,12 +32,14 @@ Continuously improving my problem-solving through C++ and Java while exploring d
       <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
       <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
     </td>
   </tr>
 
   <tr>
     <th align="left">Frontend Development</th>
     <td>
+      <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
     </td>
@@ -46,13 +48,30 @@ Continuously improving my problem-solving through C++ and Java while exploring d
   <tr>
     <th align="left">Backend & Frameworks</th>
     <td>
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white" />
+    </td>
+  </tr>
+
+  <tr>
+    <th align="left">Cybersecurity & Networking</th>
+    <td>
+      <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+      <img src="https://img.shields.io/badge/Nmap-0E4F88?style=for-the-badge&logo=gnubash&logoColor=white" />
     </td>
   </tr>
 
   <tr>
     <th align="left">Databases & Tools</th>
     <td>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
       <img src="https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
     </td>
   </tr>
@@ -71,54 +90,41 @@ Continuously improving my problem-solving through C++ and Java while exploring d
   </tr>
 
   <tr>
-    <td><b>ECHOSOUL</b><br><i>Digital Emotional Wellness Platform</i></td>
+    <td><b>PRIVACY-PRESERVING DATA SHARING GATEWAY</b><br><i>Secure Data Sharing Middleware</i></td>
     <td>
-      A comprehensive mental health platform designed to help teens and young adults process emotions, reflect, and grow through therapeutic tools and AI-powered support.
+      A privacy-aware middleware for secure organization-to-organization data sharing featuring sensitive-data detection, data minimization, OPA-based authorization, hybrid encryption (AES-GCM &amp; RSA-OAEP), tamper detection, and a blockchain-style key registry.
     </td>
     <td>
-      React.js • Tailwind CSS • MongoDB • Firebase • AI APIs
+      Spring Boot • Java • OPA • AES-GCM • RSA-OAEP • PostgreSQL • REST APIs
     </td>
     <td>
-      🔗 <a href="https://github.com/sabariyuhendh/echosoul" target="_blank">View →</a>
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>VULNERABILITY SCANNER</b><br><i>Real-time Web Application Security Scanner</i></td>
-    <td>
-      A collaborative project to build a real-time vulnerability scanner for web applications with comprehensive reporting and dashboard features.
-    </td>
-    <td>
-      React.js • Tailwind CSS • GitHub
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sabariyuhendh/vulnerability-scanner" target="_blank">View →</a>
+      🔗 <a href="https://github.com/sangeethmarisamy" target="_blank">View →</a>
     </td>
   </tr>
 
   <tr>
-    <td><b>DEVCONNECT</b><br><i>Developer Social Network & Collaboration Hub</i></td>
+    <td><b>GHOSTWARE</b><br><i>AI-Powered Network Intrusion Detection &amp; Auto-Response</i></td>
     <td>
-      A specialized social networking and collaboration platform designed exclusively for software developers, unifying professional networking, knowledge exchange, and peer collaboration.
+      A real-time network security system that monitors live traffic, detects anomalous activities using machine learning, and executes automated firewall responses via <code>iptables</code> to block suspicious IP addresses.
     </td>
     <td>
-      React.js • Node.js • MongoDB • WebSockets
+      Python • Machine Learning • Scikit-learn • Tshark • WebSockets • Linux • Bash • iptables
     </td>
     <td>
-      🔗 <a href="https://github.com/sabariyuhendh/devconnect" target="_blank">View →</a>
+      🔗 <a href="https://github.com/sangeethmarisamy" target="_blank">View →</a>
     </td>
   </tr>
 
   <tr>
-    <td><b>EXPENSE TRACKER</b><br><i>Financial Management System</i></td>
+    <td><b>TODO APPLICATION</b><br><i>Task Management System</i></td>
     <td>
-      A comprehensive expense tracker application built with Maven, featuring SQL database integration for efficient financial tracking and money management.
+      A Java-based task management application supporting full CRUD operations, task categorization, and automated status updates built with Maven for scalable project management.
     </td>
     <td>
-      Java • Maven • MySQL • Spring Boot
+      Java • Maven • MySQL • Swing
     </td>
     <td>
-      🔗 <a href="https://github.com/sabariyuhendh/expense-tracker" target="_blank">View →</a>
+      🔗 <a href="https://github.com/sangeethmarisamy" target="_blank">View →</a>
     </td>
   </tr>
 </table>
@@ -126,14 +132,13 @@ Continuously improving my problem-solving through C++ and Java while exploring d
 
 ##  DSA & Problem Solving Achievements
 
-###  **300+ Problems Solved Across Platforms**
+###  **920+ Problems Solved Across Platforms | 45+ Contests | 135-Day Streak**
 
-| Platform | Problems Solved | Max Rating |
-|----------|----------------|------------|
-| **LeetCode** | 42 | 1468 |
-| **CodeChef** | 315 | 1138 |
-| **CodeForces** | - | 363 |
-| **GeeksForGeeks** | - | - |
+| Platform | Problems Solved | Current Rating | Max Rating | Rank / Badge |
+|----------|----------------|----------------|------------|--------------|
+| **LeetCode** | 470+ | 1401 | 1469 | Top 63.06% Globally |
+| **CodeChef** | 450+ | 1431 | 1431 | 2 Star (Global Rank 37,022) |
+| **Codeforces** | - | 798 | 893 | Newbie |
 
 ##  GitHub Analytics
 
@@ -178,19 +183,19 @@ Continuously improving my problem-solving through C++ and Java while exploring d
 
 ---
 
-##  Currently Learning  
-- Advanced React patterns and state management
-- Backend integration with Firebase & MongoDB
-- Advanced Data Structures & Algorithms
-- Problem Solving techniques and optimization
-- Full-Stack Development best practices
+##  Currently Exploring & Building  
+- Privacy-preserving middleware and zero-trust cryptographic architectures
+- AI-driven network intrusion detection and automated Linux firewall defenses
+- Scalable backend systems with Spring Boot, PostgreSQL, and REST APIs
+- Advanced Data Structures, Algorithms, and Competitive Programming
+- Cloud Computing & Enterprise Networking (CCNA / IBM Cloud)
 
 ---
 
 ##  Connect with Me  
 <p align="left">
   <a href="https://github.com/sangeethmarisamy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sangeeth-m/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/sangeethmarisamy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:kit28.24bcb046@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>  
 
